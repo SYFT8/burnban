@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Burnban launch video scenes</title>
+<style>
+@font-face{font-family:Schibsted;src:url(../../interactive-demo/assets/schibsted-grotesk.woff2) format("woff2");font-weight:400 900}
+@font-face{font-family:Spline;src:url(../../interactive-demo/assets/spline-sans-mono.woff2) format("woff2");font-weight:300 700}
+@font-face{font-family:Newsreader;src:url(../../interactive-demo/assets/newsreader.woff2) format("woff2");font-weight:400 700}
+:root{--night:#0b0806;--night2:#151009;--paper:#f6f2e6;--muted:#a99a82;--ember:#f04e00;--emberhi:#ff9957;--green:#9dc76c;--line:#4c3323;--sans:Schibsted,system-ui,sans-serif;--mono:Spline,ui-monospace,monospace;--serif:Newsreader,Georgia,serif}
+*{box-sizing:border-box}html,body{width:1920px;height:1080px;margin:0;overflow:hidden;background:var(--night);color:var(--paper)}
+body{font-family:var(--sans);background:radial-gradient(1300px 640px at 68% -15%,rgba(240,78,0,.16),transparent 62%),var(--night)}
+.scene{position:absolute;inset:0;display:none;padding:70px 96px 128px}.scene.active{display:block}
+.brand{height:48px;display:flex;align-items:center;gap:18px}.brand img{width:42px;height:42px}.word{font-size:28px;font-weight:850;letter-spacing:.2em}.word b{color:var(--emberhi)}.brand .rule{height:1px;background:linear-gradient(90deg,#593b27,transparent);flex:1;margin-left:20px}.brand .tag{font:600 13px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#8d7f6a}
+.eyebrow{font:700 14px var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--emberhi)}
+h1,h2{margin:20px 0 0;line-height:.98;letter-spacing:-.045em}h1{font-size:96px}h2{font-size:72px}.impact{color:var(--emberhi)}
+.lede{font:italic 29px/1.45 var(--serif);color:#d2c6b4;margin:24px 0 0;max-width:720px}
+.micro{font:600 14px var(--mono);letter-spacing:.05em;color:var(--muted)}
+.lower{position:absolute;left:96px;right:96px;bottom:60px;display:flex;align-items:center;gap:16px}.lower .line{height:1px;flex:1;background:linear-gradient(90deg,#4b3323,transparent)}.lower .url{font:700 19px var(--mono);letter-spacing:.08em;color:var(--emberhi)}
+.captionbar{position:absolute;left:50%;bottom:102px;transform:translateX(-50%);z-index:20;width:max-content;max-width:1480px;padding:11px 20px 12px;border-radius:8px;background:rgba(0,0,0,.84);box-shadow:0 12px 38px rgba(0,0,0,.38);font:650 27px/1.3 var(--sans);text-align:center;color:#fff;text-wrap:balance}
+.terminal{background:#090705;border:1px solid #5a3c28;border-radius:14px;overflow:hidden;box-shadow:0 30px 100px rgba(0,0,0,.52)}.termbar{height:54px;border-bottom:1px solid #35251c;display:flex;align-items:center;gap:9px;padding:0 19px;color:#786d5e;font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase}.termbar i{width:10px;height:10px;border-radius:50%;background:#403026}.termbar span{margin-left:7px}.termbody{padding:30px 34px 34px;font:21px/1.58 var(--mono);color:#ddd3c3;white-space:pre-wrap}.prompt{color:var(--green)}.cmd{color:white}.dim{color:#847867}.orange{color:var(--emberhi)}.green{color:var(--green)}
+.bigmoney{font:750 112px/1 var(--mono);color:var(--emberhi);letter-spacing:-.06em;margin:14px 0 8px}.mult{font:750 35px var(--mono);color:var(--green)}
+.grid{display:grid;grid-template-columns:.83fr 1.17fr;gap:70px;align-items:center;height:calc(100% - 70px)}
+.copy{align-self:center}.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.pill{padding:10px 13px;border:1px solid var(--line);border-radius:999px;font:650 13px var(--mono);color:#b8aa96}
+.window{border:1px solid #513522;border-radius:14px;background:#090705;overflow:hidden;box-shadow:0 35px 100px rgba(0,0,0,.52)}.windowbar{height:46px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #35251c;padding:0 16px}.windowbar i{width:9px;height:9px;border-radius:50%;background:#453228}.windowbar span{margin-left:8px;font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#756957}.window img{display:block;width:100%;height:auto}
+.browser-shot{position:absolute;left:96px;right:96px;top:170px;bottom:142px;border:1px solid #513522;border-radius:14px;overflow:hidden;background:#070503;box-shadow:0 35px 100px rgba(0,0,0,.52)}.browser-shot img{width:100%;height:100%;object-fit:cover;object-position:top center}.browser-shot.bottom img{object-position:center bottom}
+.title-card{position:absolute;left:136px;top:210px;width:660px;padding:24px 28px;border:1px solid #68442b;border-radius:10px;background:rgba(11,8,6,.95);box-shadow:0 20px 60px rgba(0,0,0,.5)}.title-card h2{font-size:54px;margin-top:12px}.title-card p{font:italic 23px/1.42 var(--serif);color:#d2c6b4;margin:14px 0 0}
+.callout{position:absolute;border:2px solid var(--emberhi);border-radius:9px;box-shadow:0 0 0 10px rgba(240,78,0,.13),0 0 42px rgba(240,78,0,.18)}
+.callout-label{position:absolute;padding:11px 15px;border-radius:6px;background:var(--ember);font:750 15px var(--mono);letter-spacing:.03em;color:#fff;box-shadow:0 12px 35px rgba(0,0,0,.4)}
+.command{position:absolute;left:50%;bottom:168px;transform:translateX(-50%);border:1px solid #65432c;border-radius:8px;padding:15px 20px;background:rgba(8,6,4,.96);font:19px var(--mono);box-shadow:0 16px 45px rgba(0,0,0,.48)}.command .prompt{margin-right:8px}
+.trustrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}.trustbox{padding:20px;border:1px solid var(--line);background:#120d09;border-radius:9px}.trustbox strong{display:block;color:var(--emberhi);font:750 17px var(--mono)}.trustbox span{display:block;margin-top:7px;color:#aa9b86;font:18px/1.35 var(--serif)}
+.center{height:calc(100% - 55px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.center h1{font-size:118px;max-width:1350px}.center .lede{max-width:960px}.cta-mark{width:102px;height:102px;margin-bottom:26px;filter:drop-shadow(0 0 35px rgba(240,78,0,.3))}.install{margin-top:34px;padding:18px 28px;border:1px solid #6a432a;border-radius:9px;background:#130d09;font:750 27px var(--mono);color:#fff}.install span{color:var(--green);margin-right:12px}.final-pills{display:flex;gap:14px;margin-top:28px}.final-pills .pill{font-size:15px}
+.s1 .grid{grid-template-columns:.88fr 1.12fr}.s1 h1{font-size:79px}.s1 .terminal{transform:translateY(18px)}
+.s2 .window img{height:650px;object-fit:cover;object-position:top center}.s2 h2{font-size:78px}
+.s3 .callout{left:830px;top:350px;width:720px;height:145px}.s3 .callout-label{left:1390px;top:470px}
+.s4 .callout{left:242px;right:242px;top:405px;height:73px}.s4 .callout-label{right:210px;top:350px}
+.s5 .callout.one{left:242px;top:634px;width:760px;height:250px}.s5 .callout.two{right:242px;top:634px;width:535px;height:250px}.s5 .callout-label{left:50%;top:578px;transform:translateX(-50%)}
+.s6 .title-card{top:385px}.s6 .browser-shot img{object-position:top center}.s6 .callout{left:242px;right:242px;top:275px;height:66px}.s6 .callout-label{right:210px;top:350px;background:#b83228}
+.s7 .grid{grid-template-columns:.8fr 1.2fr}.s7 .termbody{font-size:22px}.s7 h2{font-size:80px}
+</style>
+</head>
+<body>
+<section class="scene s1" data-scene="1">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">Local AI spend enforcement</div></div>
+  <div class="grid">
+    <div class="copy"><div class="eyebrow">The number hiding in your logs</div><h1>Your $200 plan did <span class="impact">$4,173</span> of work.</h1><p class="lede">API-equivalent usage on one maintainer machine. Not a provider bill.</p></div>
+    <div class="terminal"><div class="termbar"><i></i><i></i><i></i><span>local terminal</span></div><div class="termbody"><span class="prompt">~ $</span> <span class="cmd">burnban subsidy</span>
+
+<span class="dim">BURNBAN LOCAL USAGE — last 30 days</span>
+<div class="bigmoney">$4,173.49</div><span class="mult">20.9×</span> <span class="dim">a $200 Claude Max plan</span>
+
+<span class="dim">Claude Code · 2,015 sessions · cache-aware</span></div></div>
+  </div><div class="lower"><span class="micro">API-equivalent, not an invoice</span><span class="line"></span><span class="url">burnban.sh</span></div>
+</section>
+
+<section class="scene s2" data-scene="2">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">Local-plan usage</div></div>
+  <div class="grid"><div class="copy"><div class="eyebrow">No proxy required</div><h2>Read the logs your agents <span class="impact">already keep.</span></h2><p class="lede">Claude Code, Codex, Hermes, OpenClaw, and Goose—scanned in place, read-only.</p><div class="pills"><span class="pill">No signup</span><span class="pill">No cloud ledger</span><span class="pill">No additional telemetry</span></div></div>
+    <div class="window"><div class="windowbar"><i></i><i></i><i></i><span>localhost · demo data</span></div><img src="../../interactive-demo/assets/dashboard-30-days.png" alt=""></div>
+  </div><div class="lower"><span class="micro">Subscription usage at API-equivalent prices</span><span class="line"></span><span class="url">burnban subsidy</span></div>
+</section>
+
+<section class="scene s3" data-scene="3">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">One local view</div></div>
+  <div class="browser-shot"><img src="../../interactive-demo/assets/dashboard-30-days.png" alt=""></div>
+  <div class="title-card"><div class="eyebrow">Every source · every token type</div><h2>Nothing hidden behind <span class="impact">one total.</span></h2><p>Source, model, input, output, cache reads, and cache writes stay separate.</p></div>
+  <div class="callout"></div><div class="callout-label">Priced locally</div>
+  <div class="lower"><span class="micro">Demo fixture · no personal logs shown</span><span class="line"></span><span class="url">localhost only</span></div>
+</section>
+
+<section class="scene s4" data-scene="4">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">API-key guardrails</div></div>
+  <div class="browser-shot"><img src="../../interactive-demo/assets/api-budget.png" alt=""></div>
+  <div class="title-card"><div class="eyebrow">Watch the burn</div><h2>Then cap the <span class="impact">next dollar.</span></h2><p>Daily, weekly, monthly, and per-agent caps are checked at admission.</p></div>
+  <div class="callout"></div><div class="callout-label">Budget fuse · enforced locally</div>
+  <div class="command"><span class="prompt">$</span> burnban cap --daily 10 --weekly 40 --monthly 120</div>
+  <div class="lower"><span class="micro">Bounded requests known not to fit are denied with a clear 402</span><span class="line"></span><span class="url">keys never stored</span></div>
+</section>
+
+<section class="scene s5" data-scene="5">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">Attribution</div></div>
+  <div class="browser-shot bottom"><img src="../../interactive-demo/assets/models-agents-waste.png" alt=""></div>
+  <div class="title-card"><div class="eyebrow">Make spend explain itself</div><h2>By model. By agent. <span class="impact">With receipts.</span></h2><p>See who spent it, where cache helped, and which calls may be duplicates.</p></div>
+  <div class="callout one"></div><div class="callout two"></div><div class="callout-label">Attribution + waste signals</div>
+  <div class="lower"><span class="micro">Heuristics are labeled as signals—not proof</span><span class="line"></span><span class="url">local SQLite</span></div>
+</section>
+
+<section class="scene s6" data-scene="6">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">Emergency stop</div></div>
+  <div class="browser-shot"><img src="../../interactive-demo/assets/burn-ban.png" alt=""></div>
+  <div class="title-card"><div class="eyebrow">The kill switch is real</div><h2>New proxied requests, <span class="impact">paused locally.</span></h2><p><code>burnban ban</code> blocks new provider-bound requests through this instance. <code>burnban lift</code> resumes them.</p></div>
+  <div class="callout"></div><div class="callout-label">BURN BAN IN EFFECT</div>
+  <div class="lower"><span class="micro">Immediate · visible · reversible by the operator</span><span class="line"></span><span class="url">burnban ban</span></div>
+</section>
+
+<section class="scene s7" data-scene="7">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">What-if repricing</div></div>
+  <div class="grid"><div class="copy"><div class="eyebrow">Recorded mix · different model</div><h2>Find the cheaper path <span class="impact">before the next run.</span></h2><p class="lede">Recorded, priced request usage is repriced separately. Cache economics included.</p></div>
+    <div class="terminal"><div class="termbar"><i></i><i></i><i></i><span>local terminal</span></div><div class="termbody"><span class="prompt">~ $</span> <span class="cmd">burnban whatif --since 7d</span>
+
+<span class="dim">your actual mix</span>       <span class="orange">$51.50</span>  <span class="dim">(530 requests)</span>
+
+<span class="green">claude-haiku-4-5</span>       $9.22    −82%
+<span class="green">gpt-5.6-luna</span>           $9.69    −81%
+<span class="green">grok-4.5</span>              $14.96    −71%
+
+<span class="dim">Estimate, not a quote.</span></div></div>
+  </div><div class="lower"><span class="micro">Recorded token usage against the bundled pricing table</span><span class="line"></span><span class="url">burnban whatif</span></div>
+</section>
+
+<section class="scene s8" data-scene="8">
+  <div class="brand"><img src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="word">BURN<b>BAN</b></div><div class="rule"></div><div class="tag">Open source · local first</div></div>
+  <div class="center"><img class="cta-mark" src="../../interactive-demo/assets/burnban-mark.svg" alt=""><div class="eyebrow">One binary. Your machine. Your rules.</div><h1>Meter. Itemize. <span class="impact">Cap.</span></h1><p class="lede">Install Burnban and get your number.</p><div class="install"><span>$</span> curl -fsSL https://burnban.sh/install | sh</div><div class="final-pills"><span class="pill">MIT licensed</span><span class="pill">Local SQLite</span><span class="pill">No account</span><span class="pill">Keys never stored</span></div></div>
+  <div class="lower"><span class="micro">Run the safe fixture first: burnban demo</span><span class="line"></span><span class="url">burnban.sh</span></div>
+</section>
+<script type="module">
+const requested=new URLSearchParams(location.search).get('scene')||'1';
+const active=document.querySelector(`[data-scene="${requested}"]`);
+active?.classList.add('active');
+const narration=await fetch('narration.json').then(response=>response.json());
+const line=narration.find(item=>String(item.scene)===requested)?.text;
+if(active&&line){const caption=document.createElement('div');caption.className='captionbar';caption.textContent=line;active.append(caption)}
+</script>
+</body>
+</html>

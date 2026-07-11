@@ -1,0 +1,80 @@
+1
+00:00:00,350 --> 00:00:06,223
+AI coding agents can run all day, while usage disappears across subscriptions and API keys.
+
+2
+00:00:06,223 --> 00:00:15,621
+On one maintainer machine, Burnban priced thirty days at four thousand one hundred seventy-three dollars of API-equivalent work—twenty point nine times a two-hundred-dollar plan.
+
+3
+00:00:16,683 --> 00:00:18,993
+That is not a provider bill.
+
+4
+00:00:18,993 --> 00:00:23,228
+It shows what the same tokens would cost at API rates.
+
+5
+00:00:23,228 --> 00:00:28,617
+Burnban reads supported Claude Code, Codex, Hermes, OpenClaw, and Goose logs in place, read-only.
+
+6
+00:00:29,683 --> 00:00:30,646
+No signup.
+
+7
+00:00:30,646 --> 00:00:32,089
+No cloud ledger.
+
+8
+00:00:32,089 --> 00:00:33,532
+No additional telemetry.
+
+9
+00:00:33,532 --> 00:00:38,824
+Source, model, input, output, cache reads, and cache writes stay separate.
+
+10
+00:00:39,883 --> 00:00:46,363
+For API-key agents, point the base URL at localhost, then set daily, weekly, monthly, or per-agent caps.
+
+11
+00:00:46,363 --> 00:00:51,318
+Bounded requests known not to fit are denied before they reach the provider.
+
+12
+00:00:52,383 --> 00:01:00,358
+The dashboard attributes spend by model and agent, shows cache behavior, and surfaces potential duplicate calls as clearly labeled signals.
+
+13
+00:01:01,417 --> 00:01:02,886
+Need an emergency stop?
+
+14
+00:01:02,886 --> 00:01:08,398
+Burnban's kill switch blocks new provider-bound requests routed through that instance, until you lift it.
+
+15
+00:01:09,450 --> 00:01:15,444
+Burnban what-if reprices the recorded token mix across every model in the table, with cache economics included.
+
+16
+00:01:16,494 --> 00:01:17,699
+One MIT-licensed binary.
+
+17
+00:01:17,699 --> 00:01:18,502
+Local SQLite.
+
+18
+00:01:18,502 --> 00:01:19,305
+No account.
+
+19
+00:01:19,305 --> 00:01:20,510
+Keys never stored.
+
+20
+00:01:20,510 --> 00:01:26,133
+Install Burnban, run the safe demo, and get your number at burnban dot sh.
+

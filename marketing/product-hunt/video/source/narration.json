@@ -1,0 +1,34 @@
+[
+  {
+    "scene": 1,
+    "text": "AI coding agents can run all day, while usage disappears across subscriptions and API keys. On one maintainer machine, Burnban priced thirty days at four thousand one hundred seventy-three dollars of API-equivalent work—twenty point nine times a two-hundred-dollar plan."
+  },
+  {
+    "scene": 2,
+    "text": "That is not a provider bill. It shows what the same tokens would cost at API rates. Burnban reads supported Claude Code, Codex, Hermes, OpenClaw, and Goose logs in place, read-only."
+  },
+  {
+    "scene": 3,
+    "text": "No signup. No cloud ledger. No additional telemetry. Source, model, input, output, cache reads, and cache writes stay separate."
+  },
+  {
+    "scene": 4,
+    "text": "For API-key agents, point the base URL at localhost, then set daily, weekly, monthly, or per-agent caps. Bounded requests known not to fit are denied before they reach the provider."
+  },
+  {
+    "scene": 5,
+    "text": "The dashboard attributes spend by model and agent, shows cache behavior, and surfaces potential duplicate calls as clearly labeled signals."
+  },
+  {
+    "scene": 6,
+    "text": "Need an emergency stop? Burnban's kill switch blocks new provider-bound requests routed through that instance, until you lift it."
+  },
+  {
+    "scene": 7,
+    "text": "Burnban what-if reprices the recorded token mix across every model in the table, with cache economics included."
+  },
+  {
+    "scene": 8,
+    "text": "One MIT-licensed binary. Local SQLite. No account. Keys never stored. Install Burnban, run the safe demo, and get your number at burnban dot sh."
+  }
+]
